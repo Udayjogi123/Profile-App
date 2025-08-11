@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "872206090558",
+    "project_id": "profile-app-b1257",
+    "storage_bucket": "profile-app-b1257.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872206090558:android:79b15e15eb58c19fe72c6f",
+        "android_client_info": {
+          "package_name": "com.example.profileapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7ef4ISp4xZQpx1OrrWvm14CSMZ-IUvp4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
